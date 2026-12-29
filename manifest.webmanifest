@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "REDORA — Productivity & Islamic Desktop",
+  "short_name": "REDORA",
+  "description": "Bilingual Arabic & English productivity workspace with Prayer Times, Adhan, Qibla Compass, Quran, Radio, and private local IndexedDB storage.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1110",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
